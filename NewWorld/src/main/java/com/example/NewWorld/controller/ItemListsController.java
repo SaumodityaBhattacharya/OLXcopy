@@ -2,8 +2,11 @@ package com.example.NewWorld.controller;
 
 import com.example.NewWorld.entity.Category;
 import com.example.NewWorld.entity.Items;
+import com.example.NewWorld.redis.RedisTestService;
 import com.example.NewWorld.service.ItemService;
 import jakarta.validation.Valid;
+import org.springframework.boot.CommandLineRunner;
+import org.springframework.context.annotation.Bean;
 import org.springframework.web.bind.annotation.*;
 
 import java.time.LocalDateTime;
@@ -12,6 +15,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/itemLists/api")
+
 
 public class ItemListsController {
     private final ItemService itemService;
